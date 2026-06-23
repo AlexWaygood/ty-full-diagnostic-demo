@@ -1,0 +1,26 @@
+{
+  "folders": [
+    {
+      "name": "launcher",
+      "path": "launcher"
+    }
+  ],
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "Open demo with local ty extension",
+        "type": "extensionHost",
+        "request": "launch",
+        "runtimeExecutable": "${execPath}",
+        "args": [
+          "--extensionDevelopmentPath=${workspaceFolder:launcher}/../../ty-vscode",
+          "${workspaceFolder:launcher}/.."
+        ],
+        "outFiles": [
+          "${workspaceFolder:launcher}/../../ty-vscode/dist/**/*.js"
+        ]
+      }
+    ]
+  }
+}

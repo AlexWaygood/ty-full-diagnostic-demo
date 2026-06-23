@@ -1,0 +1,8 @@
+{
+  "ty.path": [
+    "${workspaceFolder}/../ruff/target/debug/ty",
+    "${workspaceFolder}/../ruff/target/debug/ty.exe"
+  ],
+  "ty.diagnosticMode": "workspace",
+  "python.analysis.typeCheckingMode": "off"
+}
